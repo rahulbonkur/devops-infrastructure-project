@@ -1,4 +1,12 @@
-# AWS DevOps Infrastructure Automation Platform
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:090d1a,50:172554,100:00d9ff&text=AWS%20DEVOPS%20INFRASTRUCTURE&fontColor=ffffff&fontSize=34&fontAlignY=40&desc=TERRAFORM%20%E2%80%A2%20JENKINS%20%E2%80%A2%20ANSIBLE&descAlignY=60&animation=fadeIn&stroke=00d9ff&strokeWidth=1" width="100%" alt="AWS DEVOPS INFRASTRUCTURE"/>
+
+[![GitHub](https://img.shields.io/badge/GITHUB-rahulbonkur-0b1020?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rahulbonkur) [![Explore](https://img.shields.io/badge/EXPLORE-SOURCE%20CODE-111827?style=for-the-badge&logo=github&logoColor=00d9ff)](https://github.com/rahulbonkur/devops-infrastructure-project)
+
+</div>
+
+---
 
 ![AWS](https://img.shields.io/badge/Cloud-AWS-232F3E?logo=amazonaws&logoColor=white)
 ![Terraform](https://img.shields.io/badge/IaC-Terraform-7B42BC?logo=terraform&logoColor=white)
