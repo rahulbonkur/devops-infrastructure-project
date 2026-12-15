@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/project-cover.svg" width="100%" alt="CLOUD / INFRASTRUCTURE — PLATFORM ENGINEERING"/>
+<img src="./assets/project-cover.gif" width="100%" alt="CLOUD / INFRASTRUCTURE — PLATFORM ENGINEERING"/>
 
 [ PROJECT OVERVIEW ](./) &nbsp; · &nbsp; [ SOURCE CODE ](https://github.com/rahulbonkur/devops-infrastructure-project) &nbsp; · &nbsp; [ AUTHOR ](https://github.com/rahulbonkur)
 
@@ -103,6 +103,6 @@ Maintained by **Rahul Bonkur**.
 
 <div align="center">
 
-<img src="./assets/project-footer.svg" width="100%" alt="PLATFORM ENGINEERING footer"/>
+<img src="./assets/project-footer.gif" width="100%" alt="PLATFORM ENGINEERING footer"/>
 
 </div>
