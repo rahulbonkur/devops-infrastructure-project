@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:090d1a,50:172554,100:00d9ff&text=AWS%20DEVOPS%20INFRASTRUCTURE&fontColor=ffffff&fontSize=34&fontAlignY=40&desc=TERRAFORM%20%E2%80%A2%20JENKINS%20%E2%80%A2%20ANSIBLE&descAlignY=60&animation=fadeIn&stroke=00d9ff&strokeWidth=1" width="100%" alt="AWS DEVOPS INFRASTRUCTURE"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=260&section=header&text=AWS%20DEVOPS%20INFRASTRUCTURE&fontSize=34&fontColor=ffffff&fontAlignY=38&desc=CLOUD%20ENGINEERING%20%20%E2%80%A2%20%20IaC%20%20%E2%80%A2%20%20CI%2FCD&descSize=14&descAlignY=58&animation=twinkling&color=0:050816,18:00f5ff,48:6366f1,78:ec4899,100:090b1a&stroke=00f5ff&strokeWidth=2" width="100%" alt="AWS DEVOPS INFRASTRUCTURE"/>
 
-[![GitHub](https://img.shields.io/badge/GITHUB-rahulbonkur-0b1020?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rahulbonkur) [![Explore](https://img.shields.io/badge/EXPLORE-SOURCE%20CODE-111827?style=for-the-badge&logo=github&logoColor=00d9ff)](https://github.com/rahulbonkur/devops-infrastructure-project)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=900&color=00f5ff&center=true&vCenter=true&width=760&lines=CLOUD%20ENGINEERING%20%20%E2%80%A2%20%20IaC%20%20%E2%80%A2%20%20CI%2FCD" alt="Animated project tagline"/>
+
+[![GitHub](https://img.shields.io/badge/OPEN%20SOURCE-0B1020?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rahulbonkur/devops-infrastructure-project) [![Profile](https://img.shields.io/badge/ENGINEER-RAHUL%20BONKUR-111827?style=for-the-badge&logo=github&logoColor=00f5ff)](https://github.com/rahulbonkur)
 
 </div>
 
