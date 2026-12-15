@@ -1,8 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=wave&height=245&section=header&text=AWS%20DEVOPS%20INFRASTRUCTURE&fontSize=32&fontColor=ffffff&fontAlignY=40&desc=CLOUD%20ENGINEERING%20%E2%80%A2%20IaC%20%E2%80%A2%20CI%2FCD&descSize=13&descAlignY=60&animation=fadeIn&color=0:071426,35:0ea5e9,70:2563eb,100:22d3ee&stroke=0ea5e9&strokeWidth=1" width="100%" alt="AWS DEVOPS INFRASTRUCTURE"/>
+![CLOUD PLATFORM](https://img.shields.io/badge/PLATFORM%2520ENGINEERING%2520%2F%252002-2563EB?style=flat-square&labelColor=111827)
 
-[![SOURCE](https://img.shields.io/badge/SOURCE%20CODE-0b1020?style=for-the-badge&logo=github&logoColor=22d3ee)](https://github.com/rahulbonkur/devops-infrastructure-project) &nbsp; [![ENGINEER](https://img.shields.io/badge/ENGINEER-RAHUL%20BONKUR-111827?style=for-the-badge&logo=github&logoColor=0ea5e9)](https://github.com/rahulbonkur)
+# AWS DevOps Infrastructure
+
+**PROVISIONING  ·  CONFIGURATION  ·  DELIVERY**
+
+[Overview](#) &nbsp;·&nbsp; [Source code](https://github.com/rahulbonkur/devops-infrastructure-project) &nbsp;·&nbsp; [Author](https://github.com/rahulbonkur)
 
 </div>
 
