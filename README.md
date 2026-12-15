@@ -1,12 +1,8 @@
 <div align="center">
 
-![CLOUD PLATFORM](https://img.shields.io/badge/PLATFORM%2520ENGINEERING%2520%2F%252002-2563EB?style=flat-square&labelColor=111827)
+<img src="./assets/project-cover.svg" width="100%" alt="CLOUD / INFRASTRUCTURE — PLATFORM ENGINEERING"/>
 
-# AWS DevOps Infrastructure
-
-**PROVISIONING  ·  CONFIGURATION  ·  DELIVERY**
-
-[Overview](#) &nbsp;·&nbsp; [Source code](https://github.com/rahulbonkur/devops-infrastructure-project) &nbsp;·&nbsp; [Author](https://github.com/rahulbonkur)
+[ PROJECT OVERVIEW ](./) &nbsp; · &nbsp; [ SOURCE CODE ](https://github.com/rahulbonkur/devops-infrastructure-project) &nbsp; · &nbsp; [ AUTHOR ](https://github.com/rahulbonkur)
 
 </div>
 
@@ -101,3 +97,12 @@ Use least-privilege IAM roles, restrict SSH access, store Jenkins credentials in
 
 ---
 Maintained by **Rahul Bonkur**.
+
+
+---
+
+<div align="center">
+
+<img src="./assets/project-footer.svg" width="100%" alt="PLATFORM ENGINEERING footer"/>
+
+</div>
